@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XANAR PAYMENT</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #0d0000;
+      font-family: 'Courier New', Courier, monospace;
+      color: white;
+      text-align: center;
+    }
+
+    h1 {
+      color: #ff0000;
+      text-shadow: 0 0 10px red;
+      margin-top: 30px;
+      font-size: 2.5em;
+    }
+
+    img {
+      width: 220px;
+      border-radius: 50%;
+      box-shadow: 0 0 20px red;
+      margin-top: 20px;
+    }
+
+    .info {
+      margin: 20px;
+      font-size: 1.1em;
+      color: #cccccc;
+    }
+
+    .pay-box {
+      margin: 20px auto;
+      padding: 15px;
+      width: 300px;
+      background: #1a0000;
+      border: 2px solid red;
+      border-radius: 15px;
+      box-shadow: 0 0 15px red;
+    }
+
+    .pay-box strong {
+      color: #ff0000;
+      font-size: 1.2em;
+    }
+
+    .btn {
+      display: block;
+      margin: 15px auto;
+      padding: 10px 25px;
+      background-color: #ff0000;
+      color: black;
+      border: none;
+      font-size: 1em;
+      border-radius: 10px;
+      cursor: pointer;
+      box-shadow: 0 0 10px red;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #ff4d4d;
+      box-shadow: 0 0 20px red;
+    }
+
+    .back-btn {
+      background-color: transparent;
+      border: 2px solid red;
+      color: red;
+      margin-top: 30px;
+    }
+
+    .back-btn:hover {
+      background-color: red;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>XANAR PAYMENT</h1>
+
+  <img src="https://files.catbox.moe/wk2uyj.jpg" alt="Foto Xan">
+
+  <div class="info">
+    SILAHKAN KIRIM BUKTI TRX DI<br>
+    <a href="https://t.me/Xannarr" style="color: #ff4d4d;">t.me/Xannarr</a>
+  </div>
+
+  <div class="pay-box">
+    <div><strong>DANA:</strong> <span id="nomorDANA">085171156244</span></div>
+    <button class="btn" onclick="salinNomor('nomorDANA')">Salin Nomor</button>
+  </div>
+
+  <div class="pay-box">
+    <div><strong>GOPAY:</strong> <span id="nomorGOPAY">085171156244</span></div>
+    <button class="btn" onclick="salinNomor('nomorGOPAY')">Salin Nomor</button>
+  </div>
+
+  <button class="btn back-btn" onclick="history.back()">← BACK</button>
+
+  <script>
+    function salinNomor(id) {
+      const nomor = document.getElementById(id).innerText;
+      navigator.clipboard.writeText(nomor);
+      alert('Nomor berhasil disalin: ' + nomor);
+    }
+  </script>
+
+</body>
+</html>
